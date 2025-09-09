@@ -1,0 +1,10 @@
+apiVersion: v1
+kind: Pod
+metadata:
+  name: hello-pod
+spec:
+  containers:
+    - name: hello-container
+      image: orkhan1/hello-app:1.0
+      ports:
+        - containerPort: 8080
